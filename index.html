@@ -1,781 +1,673 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kamille Aerron De Guzman · Marketing Ops</title>
-<meta name="description" content="Digital Marketing and Operations Specialist — course migrations, CRM systems, help centers and SaaS reporting for founder-led teams.">
-<meta property="og:title" content="Kamille Aerron De Guzman · Marketing Ops">
-<meta property="og:description" content="Digital Marketing and Operations Specialist — course migrations, CRM systems, help centers and SaaS reporting for founder-led teams.">
+<title>Kamille Aerron De Guzman | Marketing Operations &amp; CRM Specialist</title>
+<meta name="description" content="Remote marketing operations and CRM specialist for SaaS, online course and membership businesses. GoHighLevel CRM cleanup and workflow audits, course migration to Shopify from Kajabi and Teachable, help center content, customer onboarding and weekly SaaS reporting. Based in the Philippines.">
+<link rel="canonical" href="https://kamilleaerron.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1f5f5b">
 <meta property="og:type" content="website">
-
+<meta property="og:site_name" content="Kamille Aerron De Guzman">
+<meta property="og:url" content="https://kamilleaerron.github.io/">
+<meta property="og:title" content="Kamille Aerron De Guzman | Marketing Operations &amp; CRM Specialist">
+<meta property="og:description" content="Remote marketing operations and CRM specialist for SaaS, online course and membership businesses. GoHighLevel CRM cleanup, course migration to Shopify, help center content and SaaS reporting.">
+<meta property="og:image" content="https://kamilleaerron.github.io/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kamille Aerron De Guzman, Marketing Operations and CRM Specialist, remote from the Philippines">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kamille Aerron De Guzman | Marketing Operations &amp; CRM Specialist">
+<meta name="twitter:description" content="Remote marketing operations and CRM specialist for SaaS, online course and membership businesses. GoHighLevel CRM cleanup, course migration to Shopify, help center content and SaaS reporting.">
+<meta name="twitter:image" content="https://kamilleaerron.github.io/images/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
 <style>
-  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-Regular-latin-ext.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-Regular-latin.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-SemiBold-latin-ext.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-SemiBold-latin.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-Regular-latin-ext.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-Regular-latin.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-SemiBold-latin-ext.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-SemiBold-latin.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-
   :root {
-    --ink: #2c3a2e;
-    --muted: #5e6e5f;
-    --line: #c8ccbf;
-    --bg: #f7f6f1;
-    --surface: #edece4;
+    --ink: #1c1f24;
+    --muted: #5b6270;
+    --line: #e4e2dc;
+    --bg: #faf8f4;
     --card: #ffffff;
-    --accent: #c93c2a;
-    --accent-hover: #a93222;
-    --accent-soft: #fce8e4;
-    --dark: #3b4f3e;
-    --dark-muted: #a3b2a0;
-    --sage: #6b7f6b;
-    --sage-light: #8a9e8a;
-    --radius: 10px;
+    --accent: #1f5f5b;
+    --accent-soft: #e3efed;
+    --radius: 14px;
   }
-
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    font-family: "Source Sans 3", system-ui, sans-serif;
+    font-family: "Inter", system-ui, sans-serif;
     color: var(--ink);
     background: var(--bg);
     line-height: 1.6;
     font-size: 17px;
-    overflow-x: hidden;
   }
   a { color: var(--accent); }
   img { max-width: 100%; display: block; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
-  /* ── NAV ── */
   header.nav {
     position: sticky; top: 0; z-index: 10;
-    background: rgba(247, 246, 241, 0.92);
+    background: rgba(250, 248, 244, 0.92);
     backdrop-filter: blur(8px);
-    border-bottom: 1px solid transparent;
-    transition: border-color .3s, box-shadow .3s;
+    border-bottom: 1px solid var(--line);
   }
-  header.nav.scrolled { border-bottom-color: var(--line); box-shadow: 0 4px 20px rgba(26,24,36,.06); }
-  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  .brand { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 18px; text-decoration: none; color: var(--ink); letter-spacing: -0.01em; }
-  .nav ul { list-style: none; display: flex; align-items: center; gap: 24px; margin: 0; padding: 0; }
-  .nav ul a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500; letter-spacing: 0.02em; text-transform: uppercase; transition: color .2s; }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 700; text-decoration: none; color: var(--ink); }
+  .nav ul { list-style: none; display: flex; align-items: center; gap: 22px; margin: 0; padding: 0; }
+  .nav ul a { text-decoration: none; color: var(--muted); font-size: 15px; font-weight: 500; }
   .nav ul a:hover { color: var(--ink); }
-  .nav ul a.nav-resume { color: #fff; background: var(--accent); padding: 7px 16px; border-radius: 6px; font-weight: 600; text-transform: none; letter-spacing: 0; transition: background .2s; }
-  .nav ul a.nav-resume:hover { background: var(--accent-hover); color: #fff; }
+  .nav ul a.nav-resume { color: #fff; background: var(--accent); padding: 8px 16px; border-radius: 999px; font-weight: 600; transition: opacity .2s; }
+  .nav ul a.nav-resume:hover { color: #fff; opacity: .88; }
+  .nav ul a.nav-resume::after { display: none; }
 
-  /* ── HERO ── */
-  .hero {
-    background: var(--dark);
-    color: #fff;
-    padding: 0;
-    overflow: hidden;
-  }
-  .hero .wrap {
-    display: grid;
-    grid-template-columns: 1fr 340px;
-    gap: 60px;
-    align-items: end;
-    min-height: 520px;
-    padding-top: 80px;
-    padding-bottom: 0;
-  }
-  .hero-text { padding-bottom: 80px; }
-  .hero h1 {
-    font-family: "Newsreader", Georgia, serif;
-    font-size: clamp(40px, 5.5vw, 64px);
-    font-weight: 600;
-    line-height: 1.06;
-    letter-spacing: -0.03em;
-    margin: 0 0 24px;
-  }
-  .hero .tagline {
-    color: rgba(255,255,255,.7);
-    font-size: 19px;
-    line-height: 1.55;
-    margin: 0 0 36px;
-    max-width: 48ch;
-  }
-  .hero .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  section { padding: clamp(58px, 6.6vw, 94px) 0; }
+  h1, h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+  h2 { font-size: clamp(34px, 4.6vw, 56px); line-height: 1.02; letter-spacing: -0.025em; margin: 0 0 14px; }
+  h3 { font-size: 19px; margin: 0 0 6px; }
+  .lead { color: var(--muted); max-width: 620px; font-size: 19px; margin: 0 0 48px; }
+
+
+  .hero { padding-top: 64px; padding-bottom: 18px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(44px, 6.6vw, 82px); line-height: 0.98; letter-spacing: -0.035em; margin: 0 0 18px; }
+  .hero p.role { font-size: 19px; font-weight: 600; margin: 0 0 16px; }
+  .hero p.summary { color: var(--muted); margin: 0 0 28px; }
+  .hero .photo { border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 5; background: var(--accent-soft); }
+  .hero .photo img { width: 100%; height: 100%; object-fit: cover; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; }
   .btn {
-    display: inline-block; padding: 12px 24px; border-radius: 6px;
+    display: inline-block; padding: 12px 22px; border-radius: 999px;
     font-weight: 600; font-size: 15px; text-decoration: none;
-    border: 1.5px solid transparent; transition: background .2s, color .2s, border-color .2s;
+    border: 1.5px solid var(--accent);
   }
-  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .btn.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
-  .btn.outline { color: rgba(255,255,255,.7); border-color: rgba(255,255,255,.3); background: transparent; }
-  .btn.outline:hover { color: #fff; border-color: rgba(255,255,255,.6); }
-  .hero-photo {
-    align-self: end;
-    max-width: 340px;
-  }
-  .hero-photo img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 16px 16px 0 0;
-    object-fit: cover;
-  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.ghost { color: var(--accent); background: transparent; }
 
-  /* ── NUMBERS BAR ── */
-  .numbers {
-    background: var(--surface);
-    border-bottom: 1px solid var(--line);
-    padding: 36px 0;
-  }
-  .numbers .wrap {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-  .stat { text-align: center; flex: 1; min-width: 140px; }
-  .stat strong {
-    display: block;
-    font-family: "Newsreader", Georgia, serif;
-    font-size: 36px;
-    font-weight: 600;
-    color: var(--accent);
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-  }
-  .stat span { font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 500; }
+  .hero .wrap.stats-wrap { display: block; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 72px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 16px; }
+  .stat b { display: block; font-family: "Fraunces", Georgia, serif; font-size: 30px; color: var(--accent); line-height: 1.1; }
+  .stat span { font-size: 14px; color: var(--muted); }
 
-  /* ── SECTIONS ── */
-  section { padding: clamp(60px, 7vw, 100px) 0; }
-  h2 {
-    font-family: "Newsreader", Georgia, serif;
-    font-weight: 600;
-    font-size: clamp(30px, 4vw, 44px);
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-    margin: 0 0 12px;
-  }
-  h3 {
-    font-family: "Newsreader", Georgia, serif;
-    font-size: 22px;
-    font-weight: 600;
-    line-height: 1.25;
-    margin: 0 0 6px;
-  }
-  .lead { color: var(--muted); max-width: 56ch; font-size: 18px; margin: 0 0 48px; line-height: 1.55; }
+  .timeline { display: grid; gap: 18px; }
+  .job { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
+  .job .meta { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .job .when { color: var(--muted); font-size: 15px; }
+  .job .org { color: var(--muted); margin: 0 0 10px; font-size: 15px; }
+  .job ul { margin: 0; padding-left: 20px; }
+  .job li { margin: 4px 0; }
 
-  /* ── CASE STUDIES ── */
-  .case {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    align-items: start;
-    margin-bottom: 80px;
-  }
-  .case:nth-child(even) { direction: rtl; }
-  .case:nth-child(even) > * { direction: ltr; }
-  .case-visual { position: relative; }
-  .case-visual figure {
-    margin: 0;
-    border-radius: var(--radius);
-    overflow: hidden;
-    background: var(--card);
-    border: 1px solid var(--line);
-    transition: box-shadow .4s;
-  }
-  .case-visual figure:hover { box-shadow: 0 12px 32px rgba(26,24,36,.10); }
-  .case-visual figure img,
-  .case-visual figure video {
-    width: 100%; display: block;
-    aspect-ratio: 16 / 9; object-fit: cover; object-position: top;
-  }
-  .case-visual figure video { background: #0f1113; }
-  .case-visual figcaption { padding: 14px 16px; font-size: 14px; color: var(--muted); line-height: 1.5; }
-  .case-visual figcaption b { color: var(--ink); display: block; font-size: 15px; margin-bottom: 2px; }
-  figcaption a { font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; }
+  .card p { color: var(--muted); margin: 0 0 14px; font-size: 16px; }
+  .card .link { margin-top: auto; font-weight: 600; font-size: 15px; text-decoration: none; }
+  .card .link:hover { text-decoration: underline; }
+  .tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 600; border-radius: 999px; padding: 3px 10px; margin-bottom: 12px; align-self: flex-start; }
 
-  .case-text .company-label {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 4px 10px;
-    border-radius: 4px;
-    margin-bottom: 14px;
-  }
-  .case-text h3 { font-size: 26px; margin-bottom: 10px; }
-  .case-text .role-line { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
-  .case-text p { color: var(--muted); line-height: 1.6; margin: 0 0 14px; max-width: 52ch; }
-  .case-text ul { margin: 0 0 18px; padding-left: 18px; max-width: 52ch; }
-  .case-text li { color: var(--muted); line-height: 1.55; margin: 5px 0; font-size: 16px; }
+  .subhead { margin: 52px 0 18px; font-size: 22px; font-family: "Fraunces", Georgia, serif; }
+  .shots { display: block; }
+  .shots > figure:first-child { margin-bottom: 26px; }
+  .rest { columns: 2; column-gap: 22px; }
+  .rest.pair { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+  .rest.pair > figure { display: block; width: auto; margin: 0; }
+  .rest > figure { break-inside: avoid; -webkit-column-break-inside: avoid; display: inline-block; width: 100%; margin: 0 0 22px; }
+  figure video.shot-vid { width: 100%; display: block; background: #0f1113; }
+  figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  figure a { display: block; background: #111; }
+  figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+  figcaption { padding: 14px 18px; font-size: 15px; color: var(--muted); }
+  figcaption b { color: var(--ink); display: block; font-size: 16px; }
+  figure.wide { grid-column: 1 / -1; }
+  figure.wide img { aspect-ratio: 2 / 1; object-fit: contain; background: #20232a; }
 
-  /* Gallery beneath a case study */
-  .case-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    margin-bottom: 80px;
-  }
-  .case-gallery.two { grid-template-columns: 1fr 1fr; }
-  .case-gallery figure {
-    margin: 0;
-    border-radius: var(--radius);
-    overflow: hidden;
-    background: var(--card);
-    border: 1px solid var(--line);
-    transition: box-shadow .4s;
-  }
-  .case-gallery figure:hover { box-shadow: 0 10px 24px rgba(26,24,36,.08); }
-  .case-gallery figure img,
-  .case-gallery figure video {
-    width: 100%; display: block;
-    aspect-ratio: 16 / 9; object-fit: cover; object-position: top;
-  }
-  .case-gallery figure video { background: #0f1113; }
-  .case-gallery figure.tall img { aspect-ratio: 4 / 5; object-fit: cover; object-position: top; background: #fff; }
-  .case-gallery figure.tall.fit img { object-fit: contain; }
-  .case-gallery figure.wide { grid-column: 1 / -1; }
-  .case-gallery figure.wide img { aspect-ratio: 2 / 1; object-fit: contain; background: #20232a; }
-  .case-gallery figure.wide.auto img { aspect-ratio: auto; object-fit: contain; background: #edebe8; }
-  .case-gallery figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); line-height: 1.5; }
-  .case-gallery figcaption b { color: var(--ink); display: block; font-size: 15px; margin-bottom: 2px; }
+  figure.tall img { aspect-ratio: 4 / 5; object-fit: cover; object-position: top; background: #fff; }
+  figure.tall.fit img { object-fit: contain; }
+  figure.wide.auto img { aspect-ratio: auto; object-fit: contain; background: #eceeed; }
+  .grid.two { grid-template-columns: repeat(2, 1fr); margin-top: 18px; }
+  figcaption a { display: inline; background: none; font-weight: 600; text-decoration: none; white-space: nowrap; }  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: start; }
+  .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: start; }
+  .card .chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 4px 0 0; padding: 0; list-style: none; }
+  .card .chips li { background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 4px 11px; font-size: 13.5px; font-weight: 500; line-height: 1.4; }
+  .card .clabel { text-transform: uppercase; letter-spacing: .1em; font-size: 11px; font-weight: 700; color: var(--muted); margin: 0 0 9px; }
+  .card .does { list-style: none; margin: 0 0 18px; padding: 0; }
+  .card .does li { position: relative; padding-left: 15px; color: var(--muted); font-size: 15px; line-height: 1.5; margin-bottom: 5px; }
+  .card .does li::before { content: ""; position: absolute; left: 0; top: 9px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: .45; }
+  .card .clabel.stack { margin-top: 16px; }
+  .card .srcnote { color: var(--muted); font-size: 13px; line-height: 1.45; margin: 14px 0 0; }
+  .prior { margin-top: 56px; }
+  .prior p { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+  .prior ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
+  .prior li { border: 1px dashed var(--line); color: var(--muted); border-radius: 999px; padding: 4px 11px; font-size: 13.5px; background: transparent; }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
+  .tools span { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-size: 14px; color: var(--muted); }
 
-  /* ── WORK SECTION ── */
-  #work { background: var(--surface); }
-  .section-label {
-    font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--accent);
-    margin: 0 0 8px;
-  }
+  .marquee { margin: 46px 0 0; overflow: hidden; white-space: nowrap;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+  .track { display: inline-flex; gap: 12px; animation: slide 38s linear infinite; }
+  @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee:hover .track { animation-play-state: paused; }
+  .track span { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 14.5px; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .track { animation: none; } }
+  .contact { background: var(--accent); color: #fff; border-radius: 24px; padding: 48px; text-align: center; }
+  .contact h2 { color: #fff; }
+  .contact p { color: #d6e7e4; margin: 0 auto 24px; max-width: 560px; }
+  .contact .btn.primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .contact .btn.ghost { color: #fff; border-color: #fff; }
 
-  /* ── EXPERIENCE ── */
-  .exp-grid {
-    display: grid;
-    grid-template-columns: 160px 1fr;
-    gap: 0;
-    position: relative;
-  }
-  .exp-grid::before {
-    content: "";
-    position: absolute;
-    left: 159px;
-    top: 0;
-    bottom: 0;
-    width: 1px;
-    background: var(--line);
-  }
-  .exp-item {
-    display: contents;
-  }
-  .exp-when {
-    padding: 24px 24px 24px 0;
-    font-size: 14px;
-    color: var(--muted);
-    text-align: right;
-    font-weight: 500;
-  }
-  .exp-body {
-    padding: 24px 0 24px 32px;
-    border-bottom: 1px solid var(--line);
-    position: relative;
-  }
-  .exp-item:last-child .exp-body { border-bottom: none; }
-  .exp-body::before {
-    content: "";
-    position: absolute;
-    left: -4px;
-    top: 32px;
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: var(--accent);
-    border: 2px solid var(--surface);
-  }
-  .exp-body h3 { margin: 0 0 4px; font-size: 20px; }
-  .exp-body .org { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
-  .exp-body ul { margin: 0; padding-left: 18px; max-width: 60ch; }
-  .exp-body li { margin: 4px 0; line-height: 1.55; color: var(--muted); font-size: 16px; }
+  #experience, #skills { background: #fffdf9; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; text-align: center; }
 
-  /* ── SKILLS ── */
-  #skills { background: var(--dark); color: #fff; }
-  #skills h2 { color: #fff; }
-  #skills .lead { color: rgba(255,255,255,.6); }
-  .skills-layout {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-  }
-  .skill-card {
-    background: rgba(255,255,255,.07);
-    border: 1px solid rgba(255,255,255,.1);
-    border-radius: var(--radius);
-    padding: 24px;
-  }
-  .skill-card h3 { color: #fff; font-size: 18px; margin-bottom: 12px; }
-  .skill-card .does { list-style: none; margin: 0 0 16px; padding: 0; }
-  .skill-card .does li {
-    position: relative; padding-left: 14px;
-    color: rgba(255,255,255,.6); font-size: 15px; line-height: 1.5; margin-bottom: 5px;
-  }
-  .skill-card .does li::before {
-    content: ""; position: absolute; left: 0; top: 9px;
-    width: 4px; height: 4px; border-radius: 50%;
-    background: var(--accent); opacity: .8;
-  }
-  .skill-card .tools-row { display: flex; flex-wrap: wrap; gap: 6px; }
-  .skill-card .tools-row span {
-    font-size: 12px; font-weight: 500;
-    padding: 3px 10px; border-radius: 4px;
-    background: rgba(201,60,42,.22); color: rgba(255,255,255,.75);
-  }
-  .prior-tools { margin-top: 48px; }
-  .prior-tools p { color: rgba(255,255,255,.6); font-size: 14px; margin: 0 0 12px; max-width: 60ch; }
-  .prior-tools ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
-  .prior-tools li {
-    border: 1px dashed rgba(255,255,255,.15); color: rgba(255,255,255,.55);
-    border-radius: 4px; padding: 4px 10px; font-size: 13px;
-  }
-
-  /* ── CONTACT ── */
-  #contact { padding-bottom: clamp(60px, 7vw, 100px); }
-  .contact-box {
-    background: var(--accent);
-    color: #fff;
-    border-radius: 16px;
-    padding: 56px 48px;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 40px;
-    align-items: center;
-  }
-  .contact-box h2 { color: #fff; margin-bottom: 8px; }
-  .contact-box p { color: rgba(255,255,255,.85); margin: 0; max-width: 48ch; font-size: 18px; }
-  .contact-box .btns { display: flex; gap: 12px; flex-wrap: wrap; align-self: center; }
-  .contact-box .btn.white { background: #fff; color: var(--accent); border-color: #fff; }
-  .contact-box .btn.white:hover { background: #fce8e4; }
-  .contact-box .btn.ghost { color: #fff; border-color: rgba(255,255,255,.4); }
-  .contact-box .btn.ghost:hover { border-color: #fff; }
-
-  /* ── FOOTER ── */
-  footer { padding: 28px 0 40px; color: var(--muted); font-size: 13px; text-align: center; }
-
-  /* ── RESPONSIVE ── */
   @media (max-width: 900px) {
-    .hero .wrap { grid-template-columns: 1fr; gap: 32px; min-height: auto; padding-top: 60px; }
-    .hero-text { padding-bottom: 0; }
-    .hero-photo { max-width: 260px; justify-self: center; }
-    .hero-photo img { border-radius: 16px; }
-    .case { grid-template-columns: 1fr; gap: 24px; }
-    .case:nth-child(even) { direction: ltr; }
-    .case-gallery { grid-template-columns: 1fr 1fr; }
-    .skills-layout { grid-template-columns: 1fr; }
-    .exp-grid { grid-template-columns: 1fr; }
-    .exp-grid::before { display: none; }
-    .exp-when { text-align: left; padding: 20px 0 0 0; }
-    .exp-body { padding: 8px 0 20px 0; }
-    .exp-body::before { display: none; }
-    .contact-box { grid-template-columns: 1fr; text-align: center; }
-    .contact-box .btns { justify-content: center; }
+    .hero .wrap { grid-template-columns: 1fr; }
+    .hero .photo { max-width: 320px; }
+
+    .grid, .services, .skills-grid { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 640px) {
     body { font-size: 16px; }
-    .wrap { padding: 0 20px; }
-    .nav .wrap { padding: 0 16px; }
-    .brand { font-size: 16px; }
+    .nav .wrap { gap: 8px; padding: 0 16px; }
+    .brand { font-size: 15px; flex-shrink: 0; }
     .brand-rest { display: none; }
     .nav ul li.sm-hide { display: none; }
-    .nav ul { gap: 14px; }
-    .nav ul a { font-size: 12px; }
-    .nav ul a.nav-resume { padding: 6px 12px; font-size: 13px; }
-    .hero h1 { font-size: 32px; }
-    .hero .tagline { font-size: 17px; }
-    .numbers .wrap { flex-direction: column; gap: 20px; }
-    .stat { display: flex; align-items: baseline; gap: 8px; text-align: left; }
-    .stat strong { font-size: 28px; }
-    .case-gallery { grid-template-columns: 1fr; }
-    .case-gallery.two { grid-template-columns: 1fr; }
-    .contact-box { padding: 36px 24px; }
-    section { padding: 48px 0; }
+    .nav ul { gap: 13px; }
+    .nav ul a { font-size: 13px; white-space: nowrap; }
+    .nav ul a.nav-resume { padding: 7px 12px; font-size: 13px; }
+    .hero h1 { font-size: 36px; }
+    .stats { grid-template-columns: 1fr; gap: 14px; }
+    .grid, .grid.two, .services, .skills-grid { grid-template-columns: 1fr; }
+    .rest { columns: 1; }
+    .rest.pair { grid-template-columns: 1fr; }
+    .contact { padding: 36px 22px; }
+    section { padding: 56px 0; }
+  }
+  /* DESIGN LAYER */
+  :root { --accent-2: #3f9a92; --mint: #cfe7e3; }
+  body { overflow-x: hidden; }
+
+  /* Page background: dot grid + soft color glows */
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(circle at 1px 1px, rgba(31,95,91,.10) 1px, transparent 0) 0 0 / 26px 26px;
   }
 
-  /* ── ACCESSIBILITY ── */
-  .skip { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; z-index: 100; text-decoration: none; }
-  .skip:focus { position: fixed; top: 12px; left: 12px; width: auto; height: auto; padding: 10px 18px; background: var(--accent); color: #fff; border-radius: 8px; font-weight: 600; font-size: 15px; outline: 2px solid var(--accent); outline-offset: 3px; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-  .btn:focus-visible { outline-offset: 4px; }
-  .nav ul a.nav-resume:focus-visible { outline-color: #fff; outline-offset: 4px; }
-  .contact-box a:focus-visible { outline-color: #fff; }
-  ::selection { background: var(--accent-soft); color: var(--ink); }
-  h1, h2, h3, p, li, figcaption, .brand { overflow-wrap: break-word; word-break: break-word; }
+  /* Scroll progress bar */
+  .fx-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 60;
+    background: var(--accent); }
 
-  /* ── SCROLL REVEAL ── */
-  .fx .reveal { opacity: 0; translate: 0 24px; transition: opacity .7s ease, translate .7s cubic-bezier(.16,1,.3,1); }
+  /* Header shadow once scrolled */
+  header.nav { transition: box-shadow .3s ease, background .3s ease; }
+  header.nav.scrolled { box-shadow: 0 6px 24px rgba(28,31,36,.07); background: rgba(250,248,244,.97); }
+  .nav ul a { position: relative; }
+  .nav ul a::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 0; height: 2px; background: var(--accent); transition: width .25s; }
+  .nav ul a:hover::after { width: 100%; }
+
+  /* Hero: floating blobs and decorative shapes */
+  .hero { position: relative; }
+  .hero::before, .hero::after {
+    content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(60px); pointer-events: none;
+    animation: float 14s ease-in-out infinite;
+  }
+  .hero::before { width: 420px; height: 420px; right: -80px; top: -60px; background: rgba(63,154,146,.22); }
+  .hero::after { width: 360px; height: 360px; left: -120px; top: 240px; background: rgba(246,217,198,.7); animation-delay: -7s; }
+  @keyframes float { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(24px,-20px) scale(1.06); } }
+
+  .hero .wrap:first-child { position: relative; }
+  .hero .wrap:first-child::after {
+    content: ""; position: absolute; right: -6px; bottom: -28px; width: 120px; height: 120px; z-index: -1;
+    background: radial-gradient(circle, var(--accent) 1.6px, transparent 2px) 0 0 / 14px 14px; opacity: .35;
+  }
+  .hero .wrap:first-child::before {
+    content: ""; position: absolute; right: 30%; top: -18px; width: 54px; height: 54px; border-radius: 50%;
+    border: 2px dashed rgba(31,95,91,.35); animation: spin 22s linear infinite; pointer-events: none;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .hero .photo {
+    box-shadow: 16px 16px 0 -2px var(--bg), 16px 16px 0 0 var(--accent);
+    transition: transform .5s ease, box-shadow .5s ease;
+  }
+  .hero .photo:hover { transform: translate(-4px,-4px); box-shadow: 22px 22px 0 -2px var(--bg), 22px 22px 0 0 var(--accent); }
+  .hero .photo img { transition: transform .8s ease; }
+  .hero .photo:hover img { transform: scale(1.04); }
+
+  .hero h1 { color: var(--ink); }
+
+
+  .btn { transition: transform .2s ease, box-shadow .2s ease, background .2s, color .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.primary { background: var(--accent); }
+  .btn.primary:hover { background: #174946; }
+  .btn.ghost:hover { background: var(--accent-soft); }
+
+  /* Stat boxes */
+  .stat { position: relative; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease, border-color .3s; }
+  .stat::before { content: ""; position: absolute; left: 0; top: 0; height: 3px; width: 100%;
+    background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .4s ease; }
+  .stat::after { content: ""; position: absolute; right: -24px; bottom: -24px; width: 70px; height: 70px; border-radius: 50%; background: var(--accent-soft); opacity: .7; transition: transform .4s ease; }
+  .stat b, .stat span { position: relative; z-index: 1; }
+  .stat:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(31,95,91,.14); border-color: transparent; }
+  .stat:hover::before { transform: scaleX(1); }
+  .stat:hover::after { transform: scale(1.6); }
+
+  /* Section headings: small gradient underline */
+  section:not(.hero):not(#contact) h2::after {
+    content: ""; display: block; width: 56px; height: 4px; border-radius: 4px; margin-top: 12px;
+    background: var(--accent);
+  }
+
+  /* Experience cards */
+  .job { position: relative; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease; }
+  .job::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--accent); transform: scaleY(0); transform-origin: top; transition: transform .4s ease; }
+  .job:hover { transform: translateX(4px); box-shadow: 0 12px 30px rgba(28,31,36,.08); }
+  .job:hover::before { transform: scaleY(1); }
+
+  /* Work section: tinted band with a wave edge */
+  #work { position: relative; background: #eef5f3; }
+  #work::before {
+    content: ""; position: absolute; left: 0; right: 0; top: -59px; height: 60px; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V30C240 0 480 0 720 26s480 30 720 4v30z' fill='%23e3efed' fill-opacity='.75'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  }
+  #work::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -59px; height: 60px; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0v30c240 30 480 30 720 4S1200 0 1440 26V0z' fill='%23e3efed' fill-opacity='.35'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  }
+  .subhead { display: inline-flex; align-items: center; gap: 12px; }
+  .subhead::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--accent); transform: rotate(45deg); }
+
+  figure { transition: transform .45s cubic-bezier(.16,1,.3,1), box-shadow .45s ease; will-change: transform; }
+  figure:hover { transform: translateY(-8px) scale(1.022); box-shadow: 0 26px 52px rgba(28,31,36,.18); }
+  figure > a { overflow: hidden; }
+  figure img { transition: transform .7s ease; }
+  figure:hover img { transform: scale(1.035); }
+
+  /* Services cards */
+  .card { position: relative; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease, border-color .3s; }
+
+  .card::after { content: ""; position: absolute; left: 22px; right: 22px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0;
+    background: var(--accent); transform: scaleX(0); transition: transform .4s ease; }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 16px 34px rgba(31,95,91,.12); border-color: transparent; }
+  .card:hover::after { transform: scaleX(1); }
+  .tools span { transition: background .2s, color .2s, border-color .2s, transform .2s; }
+  .tools span:hover { background: var(--accent); color: #fff; border-color: var(--accent); transform: translateY(-2px); }
+
+  /* Contact banner: rings and pattern */
+  .contact { position: relative; overflow: hidden; isolation: isolate;
+    background: var(--accent); }
+  .contact::before { content: ""; position: absolute; z-index: -1; width: 320px; height: 320px; right: -90px; top: -120px; border-radius: 50%;
+    border: 40px solid rgba(255,255,255,.06); box-shadow: 0 0 0 40px rgba(255,255,255,.03); }
+  .contact::after { content: ""; position: absolute; z-index: -1; left: -30px; bottom: -30px; width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(255,255,255,.22) 1.5px, transparent 2px) 0 0 / 16px 16px; opacity: .6; }
+  .contact .btn.primary { background: #fff; }
+
+  /* Scroll reveal */
+  .fx .reveal { opacity: 0; translate: 0 28px; transition: opacity .8s ease, translate .8s cubic-bezier(.16,1,.3,1); }
   .fx .reveal.in { opacity: 1; translate: 0 0; }
+
+  @media (max-width: 900px) {
+    .hero .wrap:first-child::before { display: none; }
+    .hero .photo { box-shadow: 12px 12px 0 -2px var(--bg), 12px 12px 0 0 var(--accent), 0 20px 40px rgba(28,31,36,.12); }
+  }
+  @media (max-width: 640px) {
+    .hero::before { width: 280px; height: 280px; }
+    .hero::after { width: 240px; height: 240px; }
+    #work::before, #work::after { height: 34px; top: auto; }
+    #work::before { top: -33px; }
+    #work::after { bottom: -33px; }
+  }
   @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .fx .reveal { opacity: 1; translate: 0 0; }
   }
 
-  :root { caret-color: var(--accent); }
-  a:not([class]) { text-underline-offset: 3px; }
-  @supports (scrollbar-color: auto) { html { scrollbar-color: var(--line) transparent; } }
-  ::-webkit-scrollbar { width: 10px; }
-  ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: var(--line); border-radius: 5px; }
-  ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+  /* Divider line between sections */
+  main > section { position: relative; }
+  main > section:not(:last-child)::after {
+    content: ""; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
+    width: min(1032px, calc(100% - 48px)); height: 2px; border-radius: 2px; z-index: 5;
+    background: var(--accent);
+    pointer-events: none;
+  }
 </style>
 </head>
 <body>
-<a class="skip" href="#top">Skip to content</a>
 
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top">Kamille<span class="brand-rest"> De Guzman</span></a>
-    <nav aria-label="Main">
     <ul>
-      <li class="sm-hide"><a href="#work">Work</a></li>
       <li class="sm-hide"><a href="#experience">Experience</a></li>
+      <li><a href="#work">Work</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li class="sm-hide"><a href="#services">Services</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a class="nav-resume" href="resume.html">Resume</a></li>
+      <li class="nav-cta"><a class="nav-resume" href="resume.html">Resume</a></li>
     </ul>
-    </nav>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- ════ HERO ════ -->
   <section class="hero">
     <div class="wrap">
-      <div class="hero-text">
-        <h1>Marketing ops for founder-led teams</h1>
-        <p class="tagline">I handle course migrations, CRM systems, help centers and SaaS reporting so founders can focus on the product. Five years remote, currently with a Shopify app and a sailing membership.</p>
+      <div>
+        <h1>Kamille Aerron De Guzman</h1>
+        <p class="role">Digital Marketing and Operations Specialist &middot; Remote from the Philippines</p>
+        <p class="summary">I run marketing operations for founder-led SaaS and online course businesses. At Tevello, a Shopify app for online courses and communities, I work directly with the founder on course migrations, the help center, customer success stories and the weekly SaaS report. Part-time, I handle GoHighLevel CRM cleanup, workflow audits and member onboarding for Bluewater Cruising.</p>
         <div class="btns">
-          <a class="btn primary" href="#work">See my work</a>
-          <a class="btn outline" href="resume.html">Resume</a>
+          <a class="btn primary" href="resume.html">View resume</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
         </div>
       </div>
-      <div class="hero-photo">
-        <img src="images/0a3ca4527b514f6faa66c4d7bf53a1e9.jpg" alt="Portrait of Kamille Aerron De Guzman" width="340" height="460">
+      <div class="photo">
+        <img src="images/0a3ca4527b514f6faa66c4d7bf53a1e9.jpg" alt="Portrait of Kamille Aerron De Guzman">
+      </div>
+    </div>
+    <div class="wrap stats-wrap">
+      <div class="stats">
+        <div class="stat"><b>25</b><span>customers migrated onto Shopify</span></div>
+        <div class="stat"><b>52</b><span>help center articles written</span></div>
+        <div class="stat"><b>13</b><span>platforms migrated from</span></div>
+      </div>
+    </div>
+    <div class="marquee"><div class="track"><span>GoHighLevel</span><span>Shopify</span><span>Tevello</span><span>ThriveCart</span><span>Kajabi</span><span>Teachable</span><span>Podia</span><span>Mantle</span><span>Google Sheets</span><span>Google Workspace</span><span>ClickUp</span><span>Basecamp</span><span>Canva</span><span>Metricool</span><span>Claude</span><span>ChatGPT</span><span>MCP connectors</span><span>GoHighLevel</span><span>Shopify</span><span>Tevello</span><span>ThriveCart</span><span>Kajabi</span><span>Teachable</span><span>Podia</span><span>Mantle</span><span>Google Sheets</span><span>Google Workspace</span><span>ClickUp</span><span>Basecamp</span><span>Canva</span><span>Metricool</span><span>Claude</span><span>ChatGPT</span><span>MCP connectors</span></div></div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Where I've worked</h2>
+      <p class="lead">Five years of remote marketing operations with founder-led SaaS, online education and membership teams.</p>
+      <div class="timeline">
+        <div class="job">
+          <div class="meta"><h3>Digital Marketing and Operations Specialist</h3><span class="when">Mar 2024 - Oct 2026</span></div>
+          <p class="org">Tevello LLC (Shopify app for online courses and communities) · Remote</p>
+          <ul>
+            <li>Migrated courses into Tevello on Shopify from 13 platforms, including Kajabi, Teachable and Podia, for 25 customers. The largest covered 67 courses and 1,445 videos (1.12 TB).</li>
+            <li>Wrote all 52 published help center articles, with screenshots and tutorial videos on YouTube, plus internal SOPs and mobile app setup guides.</li>
+            <li>Wrote all 10 customer success stories on tevello.com, reused across newsletters and landing pages.</li>
+            <li>Built the weekly SaaS metrics and funnel report from Mantle and Google Sheets, which surfaced a subscription churn issue and led to a churn-reduction feature recommendation.</li>
+            <li>Write the monthly customer newsletter (since Nov 2024), which brought clients forward to test beta features and join success story interviews.</li>
+            <li>Coordinated marketing and operations directly with the founder in Basecamp, completing 800+ tasks across reporting, content and support.</li>
+            <li>Applied Claude, ChatGPT and MCP connectors across content drafting, integration testing and reporting.</li>
+            <li>Ran cold outreach and affiliate partner outreach through LinkedIn and email outreach tools, including the affiliate recruitment program.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="meta"><h3>CRM and Onboarding Systems Support (Part-time)</h3><span class="when">Jul 2025 - Oct 2026</span></div>
+          <p class="org">Bluewater Cruising (cruising and sailing membership programs) · Remote</p>
+          <ul>
+            <li>Handled the back end of member onboarding and upgrades, working through ClickUp checklists from 6 templates to verify each member's data was correct and complete in GoHighLevel.</li>
+            <li>Completed Phase 1 of a GoHighLevel system audit: merged duplicate client profiles, standardized tags and custom fields, assigned client IDs and verified customer counts.</li>
+            <li>Built smart lists to segment members by program, and imported contacts into GoHighLevel from Google Sheets with record counts matched.</li>
+            <li>Cleaned up legacy member records in a working sheet, added appointment status and cancellation reason tracking, and bulk-uploaded the missing fields to GoHighLevel.</li>
+            <li>Reconciled the customer success master database against the master client sheet and cleaned up member time zone records.</li>
+            <li>Audited GoHighLevel workflow enrollments for live call and planning session reminders, and removed upgraded and offboarded members from automations they no longer belonged in.</li>
+            <li>Tested onboarding automations, reported bugs such as delayed or missed task completions, and logged tickets in ClickUp.</li>
+            <li>Created affiliate links for referral partners and checked that partner accounts were on the same trial program as the main account.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="meta"><h3>Digital Marketing Specialist and Client Success Manager</h3><span class="when">Jun 2022 - Mar 2024</span></div>
+          <p class="org">Enlightened Profits Pte. Ltd (Xfactor Method SaaS) · Remote</p>
+          <ul>
+            <li>Built 9 lead generation funnels, plus websites and landing pages, in GoHighLevel and Swipe Pages for webinar, coaching, apprenticeship and bootcamp programs.</li>
+            <li>Automated backend workflows in Zapier, GoHighLevel and ActiveCampaign, plus client reminders through Zapier, ChatDaddy and Discord.</li>
+            <li>Ran media buying on Meta, Google, YouTube and TikTok, and built the ads planning and reporting dashboard the team reviewed, covering spend, CPL, CPM, CTR, view rate and cost per ThruPlay.</li>
+            <li>Onboarded 10 new clients onto the Xfactor Method SaaS platform, a white-labeled GoHighLevel CRM, handling technical support and domain setup.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="meta"><h3>Digital Marketing Specialist</h3><span class="when">May 2021 - Feb 2022</span></div>
+          <p class="org">Storm The Capital · Remote</p>
+          <ul>
+            <li>Ran landing page A/B split tests in Unbounce and ClickFunnels and analyzed funnel drop-off with Hotjar and Mouseflow heatmaps.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ════ NUMBERS ════ -->
-  <div class="numbers" aria-label="Key numbers">
-    <div class="wrap">
-      <div class="stat"><strong>25</strong><span>Customers migrated</span></div>
-      <div class="stat"><strong>52</strong><span>Help center articles</span></div>
-      <div class="stat"><strong>800+</strong><span>Basecamp tasks</span></div>
-      <div class="stat"><strong>13</strong><span>Platforms migrated from</span></div>
-      <div class="stat"><strong>5 yrs</strong><span>Remote ops</span></div>
-    </div>
-  </div>
-
-  <!-- ════ WORK ════ -->
   <section id="work">
     <div class="wrap">
-      <p class="section-label">Selected work</p>
-      <h2>What I've built and run</h2>
-      <p class="lead">Live work from Tevello, Bluewater Cruising and Xfactor Method.</p>
+      <h2>Selected work</h2>
+      <p class="lead">Live work from Tevello, onboarding and GoHighLevel systems support for Bluewater Cruising, and media buying, funnel and automation builds from my time at Xfactor Method.</p>
 
-      <!-- Tevello: Help Center -->
-      <div class="case">
-        <div class="case-visual">
-          <figure>
-            <a href="https://help.tevello.com/en/" target="_blank" rel="noopener">
-              <img src="images/ccc3aa7cd38f493d93568e855cd219b0.jpg" alt="Tevello help center article with an embedded tutorial video" loading="lazy">
-            </a>
-            <figcaption><b>Help center</b>52 articles with screenshots and tutorial videos. <a href="https://help.tevello.com/en/" target="_blank" rel="noopener">Read the help center →</a></figcaption>
-          </figure>
-        </div>
-        <div class="case-text">
-          <span class="company-label">Tevello</span>
-          <h3>Help center, content and reporting</h3>
-          <p class="role-line">Digital Marketing and Operations Specialist · Mar 2024 – Oct 2026</p>
-          <p>Tevello is a Shopify app for online courses and communities. I worked directly with the founder on course migrations, the help center, customer success stories and the weekly SaaS report.</p>
-          <ul>
-            <li>Migrated courses into Tevello on Shopify from 13 platforms for 25 customers — the largest covering 67 courses and 1,445 videos (1.12 TB).</li>
-            <li>Wrote all 52 help center articles with screenshots and tutorial videos, plus 10 customer success stories.</li>
-            <li>Built the weekly SaaS metrics report and monthly newsletter, working directly with the founder across 800+ Basecamp tasks.</li>
-            <li>Applied Claude, ChatGPT and MCP connectors across content drafting, integration testing and reporting.</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Tevello gallery -->
-      <div class="case-gallery">
-        <figure class="tall fit">
+      <h3 class="subhead">Tevello</h3>
+      <div class="shots">
+        <figure>
+          <a href="https://help.tevello.com/en/" target="_blank" rel="noopener">
+            <img src="images/ccc3aa7cd38f493d93568e855cd219b0.jpg" alt="Tevello help center article with an embedded tutorial video" loading="lazy">
+          </a>
+          <figcaption><b>Help center articles</b>All 52 published articles across Get Started, Courses, Communities and Members, written with screenshots and tutorial videos. <a href="https://help.tevello.com/en/" target="_blank" rel="noopener">Read the help center →</a></figcaption>
+        </figure>
+        <div class="rest">
+          <figure class="tall fit">
           <a href="images/a4f5c14f59dd4ba1a0cb78e819d985bd.jpg" target="_blank" rel="noopener">
             <img src="images/a4f5c14f59dd4ba1a0cb78e819d985bd.jpg" alt="Weekly SaaS metrics and funnel report with figures blurred" loading="lazy">
           </a>
-          <figcaption><b>Weekly SaaS report</b>Subscriptions, churn and MRR, built from Mantle and Google Sheets.</figcaption>
+          <figcaption><b>Weekly SaaS metrics and funnel report</b>Subscriptions, churn and MRR, plus the app listing to trial to paid funnel, built from Mantle and Google Sheets for the founder's weekly review. Figures blurred for confidentiality.</figcaption>
         </figure>
-        <figure>
-          <a href="https://www.youtube.com/playlist?list=PLlJa7x_VmK1CvtVUTbUZo5yySTijfJFF1" target="_blank" rel="noopener">
-            <img src="images/630e6da23cd74a1f8b851fa9aafe548e.jpg" alt="Tevello Help Center tutorial video playlist on YouTube" loading="lazy">
-          </a>
-          <figcaption><b>Tutorial videos</b>Step-by-step videos for the help center. <a href="https://www.youtube.com/playlist?list=PLlJa7x_VmK1CvtVUTbUZo5yySTijfJFF1" target="_blank" rel="noopener">Watch the playlist →</a></figcaption>
-        </figure>
-        <figure>
-          <a href="https://tevello.com/success-stories" target="_blank" rel="noopener">
-            <img src="images/59bbda6987414e399ccb31ad26e0e7db.jpg" alt="Tevello success stories page" loading="lazy">
-          </a>
-          <figcaption><b>Success stories</b>10 customer stories, reused in newsletters and landing pages. <a href="https://tevello.com/success-stories" target="_blank" rel="noopener">Read the stories →</a></figcaption>
-        </figure>
-      </div>
-
-      <div class="case-gallery two">
-        <figure class="wide auto">
+          <figure class="wide auto">
           <a href="images/27c1e63313794a28b6ded08d97ef29c1.png" target="_blank" rel="noopener">
             <img src="images/27c1e63313794a28b6ded08d97ef29c1.png" alt="Completed course migration tasks in Basecamp, client names blurred" loading="lazy">
           </a>
-          <figcaption><b>Course migrations</b>Courses moved from 13 platforms for 25 customers. The largest: 67 courses, 1,445 videos, 1.12 TB. Client names blurred.</figcaption>
+          <figcaption><b>Course migrations to Shopify</b>Courses moved into Tevello for 25 customers from 13 platforms, including Kajabi, Teachable, Podia, Courses Plus, LearnDash, WordPress, systeme.io, Zenler, ThriveCart, Webflow, Kartra and Thinkific. The largest covered 67 courses and 1,445 videos (1.12 TB). Shown: completed tasks in Basecamp, client names blurred.</figcaption>
         </figure>
-        <figure class="tall">
+          <figure>
+          <a href="https://www.youtube.com/playlist?list=PLlJa7x_VmK1CvtVUTbUZo5yySTijfJFF1" target="_blank" rel="noopener">
+            <img src="images/630e6da23cd74a1f8b851fa9aafe548e.jpg" alt="Tevello Help Center tutorial video playlist on YouTube" loading="lazy">
+          </a>
+          <figcaption><b>Tutorial videos on YouTube</b>Step-by-step videos for the help center, posted to Tevello's YouTube channel. <a href="https://www.youtube.com/playlist?list=PLlJa7x_VmK1CvtVUTbUZo5yySTijfJFF1" target="_blank" rel="noopener">Watch the playlist →</a></figcaption>
+        </figure>
+          <figure class="wide">
+          <a href="https://tevello.com/success-stories" target="_blank" rel="noopener">
+            <img src="images/59bbda6987414e399ccb31ad26e0e7db.jpg" alt="Tevello success stories page" loading="lazy">
+          </a>
+          <figcaption><b>Customer success stories</b>All 10 success stories on tevello.com, written from client interviews and reused in newsletters and on landing pages. <a href="https://tevello.com/success-stories" target="_blank" rel="noopener">Read the stories →</a></figcaption>
+        </figure>
+          <figure class="tall">
           <a href="images/486174d780434be294daf7c5bb1ec073.png" target="_blank" rel="noopener">
             <img src="images/486174d780434be294daf7c5bb1ec073.png" alt="Tevello monthly customer newsletter" loading="lazy">
           </a>
-          <figcaption><b>Monthly newsletter</b>Product tips, feature spotlights and customer case studies since Nov 2024.</figcaption>
+          <figcaption><b>Monthly customer newsletter</b>Written every month since Nov 2024: product tips, a feature spotlight and a customer case study. It brought clients forward to test beta features and join interviews. Click to see the full issue.</figcaption>
         </figure>
-      </div>
-
-      <div class="case-gallery two" style="margin-bottom: 80px;">
-        <figure class="wide auto">
+          <figure class="wide auto">
           <a href="images/544fa216600d408ca1046c98ba13bce4.png" target="_blank" rel="noopener">
             <img src="images/544fa216600d408ca1046c98ba13bce4.png" alt="Claude workspace with projects, connectors and custom skills" loading="lazy">
           </a>
-          <figcaption><b>AI-assisted operations</b>Claude projects, connectors to Basecamp, Shopify, Canva and Google Sheets, and custom skills. Used with ChatGPT and MCP connectors for content drafting and reporting.</figcaption>
+          <figcaption><b>AI-assisted operations</b>My Claude setup: projects for the newsletter, help desk, app listing report and case studies, connectors to Tevello, Shopify, Basecamp, Google Sheets, Canva and Metricool, and custom skills. Used with ChatGPT and MCP connectors for content drafting, integration testing and reporting.</figcaption>
         </figure>
-      </div>
-
-      <!-- Bluewater -->
-      <div class="case">
-        <div class="case-visual">
-          <figure>
-            <video class="shot-vid" autoplay loop muted playsinline preload="none"
-                   poster="images/bluewater-ghl-smart-lists.poster.jpg" aria-label="Screen recording of GoHighLevel smart lists for member programs, with contact details blurred">
-              <source src="images/bluewater-ghl-smart-lists.mp4" type="video/mp4">
-            </video>
-            <noscript><img src="images/bluewater-ghl-smart-lists.poster.jpg" alt="Screen recording of GoHighLevel smart lists"></noscript>
-            <figcaption><b>GoHighLevel smart lists</b>Members segmented by program and year, with separate partner lists. Contact details blurred.</figcaption>
-          </figure>
-        </div>
-        <div class="case-text">
-          <span class="company-label">Bluewater Cruising</span>
-          <h3>CRM cleanup and member onboarding</h3>
-          <p class="role-line">CRM and Onboarding Systems Support (Part-time) · Jul 2025 – Oct 2026</p>
-          <ul>
-            <li>Ran back-end member onboarding and upgrades through ClickUp checklists, verifying each member's data in GoHighLevel.</li>
-            <li>Completed a GHL system audit: merged duplicates, standardized tags and fields, built smart lists to segment members by program.</li>
-            <li>Cleaned up legacy records, reconciled databases, and audited workflow enrollments to remove offboarded members from automations.</li>
-          </ul>
         </div>
       </div>
 
-      <!-- Bluewater gallery -->
-      <div class="case-gallery two" style="margin-bottom: 80px;">
-        <figure class="tall fit">
+      <h3 class="subhead">Bluewater Cruising: member onboarding and GoHighLevel support</h3>
+      <div class="shots">
+        <figure class="wide">
+          <video class="shot-vid" autoplay loop muted playsinline preload="none"
+                 poster="images/bluewater-ghl-smart-lists.poster.jpg" aria-label="Screen recording of GoHighLevel smart lists for member programs, with contact details blurred">
+            <source src="images/bluewater-ghl-smart-lists.mp4" type="video/mp4">
+          </video>
+          <noscript><img src="images/bluewater-ghl-smart-lists.poster.jpg" alt="Screen recording of GoHighLevel smart lists for member programs, with contact details blurred"></noscript>
+          <figcaption><b>GoHighLevel smart lists</b>Smart lists I worked on to segment members by program and year, with separate lists for partners. Each list runs on saved filters. Contact details are blurred.</figcaption>
+        </figure>
+        <div class="rest pair">
+          <figure class="tall fit">
           <a href="images/bluewater-onboarding-templates.png" target="_blank" rel="noopener">
             <img src="images/bluewater-onboarding-templates.png" alt="ClickUp list of six member onboarding templates with their checklist steps" loading="lazy">
           </a>
-          <figcaption><b>Onboarding templates</b>6 ClickUp checklist templates behind back-end onboarding.</figcaption>
+          <figcaption><b>Member onboarding templates in ClickUp</b>The 6 checklist templates behind my back-end onboarding work. I used them to check that each member's data was correct and complete in GoHighLevel.</figcaption>
         </figure>
-        <figure class="tall fit">
+          <figure class="tall fit">
           <a href="images/bluewater-clickup-tasks.png" target="_blank" rel="noopener">
-            <img src="images/bluewater-clickup-tasks.png" alt="ClickUp tasks for workflow enrollment checks and automation bug reports" loading="lazy">
+            <img src="images/bluewater-clickup-tasks.png" alt="ClickUp tasks for workflow enrollment checks and automation bug reports, member name blurred" loading="lazy">
           </a>
-          <figcaption><b>Workflow audits</b>Checking GHL enrollments and reporting automation bugs.</figcaption>
+          <figcaption><b>Workflow audits and automation testing</b>Tasks from my ClickUp list: checking GoHighLevel reminder enrollments for upgraded and offboarded members, and reporting onboarding automation bugs such as delayed or missed task completions.</figcaption>
         </figure>
+        </div>
       </div>
 
-      <!-- Xfactor -->
-      <div class="case">
-        <div class="case-visual">
+      <h3 class="subhead">Xfactor Method: media buying and ad reporting</h3>
+      <div class="shots">
+        <figure class="wide">
+          <a href="images/xfactor-meta-ads-manager.png" target="_blank" rel="noopener">
+            <img src="images/xfactor-meta-ads-manager.png" alt="Meta Ads Manager campaign view for the Xfactor Method ad account, campaign names blurred" loading="lazy">
+          </a>
+          <figcaption><b>Meta ad account</b>The Xfactor Method Meta ad account I ran campaigns in: 293 campaigns at account level, with results, frequency, reach, CPM, CPC, CTR and ThruPlays tracked per campaign. Campaign names are blurred.</figcaption>
+        </figure>
+        <div class="rest">
           <figure>
-            <a href="images/xfactor-meta-ads-manager.png" target="_blank" rel="noopener">
-              <img src="images/xfactor-meta-ads-manager.png" alt="Meta Ads Manager campaign view for Xfactor Method" loading="lazy">
-            </a>
-            <figcaption><b>Meta ad account</b>293 campaigns across Meta, Google and YouTube. Campaign names blurred.</figcaption>
-          </figure>
-        </div>
-        <div class="case-text">
-          <span class="company-label">Xfactor Method</span>
-          <h3>Ads, funnels and automation</h3>
-          <p class="role-line">Digital Marketing Specialist · Jun 2022 – Mar 2024</p>
-          <ul>
-            <li>Built 9 lead gen funnels in GHL and Swipe Pages, ran Meta and Google ads, and onboarded 10 clients onto a white-labeled GHL CRM.</li>
-          </ul>
+          <a href="images/xfactor-meta-ad-reporting.png" target="_blank" rel="noopener">
+            <img src="images/xfactor-meta-ad-reporting.png" alt="Meta ad reporting tab in the EP Marketing Reports sheet" loading="lazy">
+          </a>
+          <figcaption><b>Meta ad reporting</b>Ad-level reporting I kept in the marketing reports sheet: spend, leads, CPL, CPM, CTR, video hook rate and cost per ThruPlay, grouped by campaign and week.</figcaption>
+        </figure>
+          <figure>
+          <a href="images/xfactor-youtube-ads-reporting.png" target="_blank" rel="noopener">
+            <img src="images/xfactor-youtube-ads-reporting.png" alt="YouTube and Google ads reporting tab with view rate and watch time columns" loading="lazy">
+          </a>
+          <figcaption><b>YouTube and Google ad reporting</b>The same dashboard's Google and YouTube side: impressions, CPM, CPC, CPV, view rate, watch time and engagements, written up as a recurring report.</figcaption>
+        </figure>
+          <figure>
+          <a href="images/xfactor-ad-planning-sheet.png" target="_blank" rel="noopener">
+            <img src="images/xfactor-ad-planning-sheet.png" alt="Ad planning sheet with audience, objective, budget, copy variants and UTM parameters" loading="lazy">
+          </a>
+          <figcaption><b>Ad planning and UTM tracking</b>How each ad was briefed before launch: audience, objective, daily budget, body copy and headline variants, with UTM source, medium, campaign and content set per ad so results tied back to the report.</figcaption>
+        </figure>
         </div>
       </div>
 
-      <!-- Xfactor gallery -->
-      <div class="case-gallery">
-        <figure>
+      <h3 class="subhead">Xfactor Method: funnels and GoHighLevel automation</h3>
+      <div class="shots">
+        <figure class="wide">
           <a href="images/xfactor-landing-pages.jpg" target="_blank" rel="noopener">
-            <img src="images/xfactor-landing-pages.jpg" alt="Collage of landing pages built for Xfactor Method" loading="lazy">
+            <img src="images/xfactor-landing-pages.jpg" alt="Collage of landing pages and websites built for Xfactor Method" loading="lazy">
           </a>
-          <figcaption><b>Landing pages and funnels</b>9 lead gen funnels for webinars, coaching and bootcamp programs.</figcaption>
+          <figcaption><b>Landing pages and websites</b>Pages built in GoHighLevel and Swipe Pages for Xfactor Method's webinars, programs and main site.</figcaption>
         </figure>
-        <figure>
+        <div class="rest">
+          <figure>
           <video class="shot-vid" autoplay loop muted playsinline preload="none"
                  poster="images/5d2435cd2d2248b797b8dd54e21f9752.poster.jpg" aria-label="GoHighLevel webinar registration workflow">
             <source src="images/5d2435cd2d2248b797b8dd54e21f9752.mp4" type="video/mp4">
           </video>
           <noscript><img src="images/5d2435cd2d2248b797b8dd54e21f9752.poster.jpg" alt="GoHighLevel webinar registration workflow"></noscript>
-          <figcaption><b>Webinar workflow</b>Tags registrants, sends confirmations and branches reminders by session date.</figcaption>
+          <figcaption><b>Webinar registration workflow</b>Tags registrants, sends confirmation emails and branches reminders by session date.</figcaption>
         </figure>
-        <figure>
-          <a href="images/xfactor-ad-planning-sheet.png" target="_blank" rel="noopener">
-            <img src="images/xfactor-ad-planning-sheet.png" alt="Ad planning sheet with audience, budget and copy variants" loading="lazy">
+          <figure>
+          <video class="shot-vid" autoplay loop muted playsinline preload="none"
+                 poster="images/0885c433cc4a48898d661b5e0e82aec3.poster.jpg" aria-label="GoHighLevel bootcamp opt-in and abandoned checkout workflow">
+            <source src="images/0885c433cc4a48898d661b5e0e82aec3.mp4" type="video/mp4">
+          </video>
+          <noscript><img src="images/0885c433cc4a48898d661b5e0e82aec3.poster.jpg" alt="GoHighLevel bootcamp opt-in and abandoned checkout workflow"></noscript>
+          <figcaption><b>Bootcamp opt-in and abandoned checkout</b>Triggered by a form opt-in, adds contacts to a Facebook audience and follows up on unfinished checkouts.</figcaption>
+        </figure>
+          <figure>
+          <a href="images/8149b2b4fd064715bddc95535a160c9a.png" target="_blank" rel="noopener">
+            <img src="images/8149b2b4fd064715bddc95535a160c9a.png" alt="GoHighLevel bootcamp abandoned cart survey workflow" loading="lazy">
           </a>
-          <figcaption><b>Ad planning</b>Audience, objective, budget, copy variants and UTMs for each ad.</figcaption>
+          <figcaption><b>Abandoned cart survey</b>Logs survey answers from bootcamp cart abandoners to Google Sheets for follow-up.</figcaption>
         </figure>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ════ EXPERIENCE ════ -->
-  <section id="experience">
-    <div class="wrap">
-      <p class="section-label">Experience</p>
-      <h2>Where I've worked</h2>
-      <p class="lead">Five years of remote marketing operations with founder-led SaaS, online education and membership teams.</p>
-
-      <div class="exp-grid">
-        <div class="exp-item">
-          <div class="exp-when">Mar 2024 –<br>Oct 2026</div>
-          <div class="exp-body">
-            <h3>Digital Marketing and Operations Specialist</h3>
-            <p class="org">Tevello LLC (Shopify app for online courses and communities) · Remote</p>
-            <ul>
-              <li>Migrated courses into Tevello on Shopify from 13 platforms for 25 customers — the largest covering 67 courses and 1,445 videos (1.12 TB).</li>
-              <li>Wrote all 52 help center articles with screenshots and tutorial videos, plus 10 customer success stories.</li>
-              <li>Built the weekly SaaS metrics report and monthly newsletter, working directly with the founder across 800+ Basecamp tasks.</li>
-              <li>Applied Claude, ChatGPT and MCP connectors across content drafting, integration testing and reporting.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="exp-item">
-          <div class="exp-when">Jul 2025 –<br>Oct 2026</div>
-          <div class="exp-body">
-            <h3>CRM and Onboarding Systems Support (Part-time)</h3>
-            <p class="org">Bluewater Cruising (cruising and sailing membership programs) · Remote</p>
-            <ul>
-              <li>Ran back-end member onboarding and upgrades through ClickUp checklists, verifying each member's data in GoHighLevel.</li>
-              <li>Completed a GHL system audit: merged duplicates, standardized tags and fields, built smart lists to segment members by program.</li>
-              <li>Cleaned up legacy records, reconciled databases, and audited workflow enrollments to remove offboarded members from automations.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="exp-item">
-          <div class="exp-when">Jun 2022 –<br>Mar 2024</div>
-          <div class="exp-body">
-            <h3>Digital Marketing Specialist</h3>
-            <p class="org">Enlightened Profits Pte. Ltd (Xfactor Method SaaS) · Remote</p>
-            <ul>
-              <li>Built 9 lead gen funnels in GHL and Swipe Pages, ran Meta and Google ads, and onboarded 10 clients onto a white-labeled GHL CRM.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="exp-item">
-          <div class="exp-when">May 2021 –<br>Feb 2022</div>
-          <div class="exp-body">
-            <h3>Digital Marketing Specialist</h3>
-            <p class="org">Storm The Capital · Remote</p>
-            <ul>
-              <li>A/B tested landing pages in Unbounce and ClickFunnels and analyzed funnel drop-off with Hotjar heatmaps.</li>
-            </ul>
-          </div>
+          <figure>
+          <a href="images/c27f6571b6884c90b518018027a8af9a.png" target="_blank" rel="noopener">
+            <img src="images/c27f6571b6884c90b518018027a8af9a.png" alt="List of GoHighLevel workflows for the apprenticeship program" loading="lazy">
+          </a>
+          <figcaption><b>Apprenticeship program workflows</b>Interest, booking, onboarding and reminder workflows for one program, organised in a single folder.</figcaption>
+        </figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════ SKILLS ════ -->
   <section id="skills">
     <div class="wrap">
-      <p class="section-label" style="color: var(--accent);">Skills</p>
       <h2>What I work with</h2>
-      <p class="lead">The stack I use day to day across Tevello and Bluewater Cruising.</p>
+      <p class="lead">What I do day to day, and the tools I do it in. This is the stack in use right now across Tevello and Bluewater Cruising.</p>
+      <div class="skills-grid">
 
-      <div class="skills-layout">
-        <div class="skill-card">
+        <div class="card">
           <h3>CRM management and data cleanup</h3>
+          <p class="clabel">What I do</p>
           <ul class="does">
             <li>GoHighLevel system audits: merging duplicate profiles, standardizing tags and custom fields</li>
             <li>Segmenting members into smart lists by program</li>
             <li>Contact imports and bulk field updates, with record counts matched</li>
             <li>Auditing workflow enrollments and removing members who no longer belong</li>
           </ul>
-          <div class="tools-row"><span>GoHighLevel</span><span>Google Sheets</span></div>
+          <p class="clabel stack">Tools</p>
+          <ul class="chips"><li>GoHighLevel</li><li>Google Sheets</li></ul>
         </div>
 
-        <div class="skill-card">
+        <div class="card">
           <h3>Course platforms and migration</h3>
+          <p class="clabel">What I do</p>
           <ul class="does">
             <li>Migrating courses, videos and members onto Shopify</li>
             <li>Rebuilding course structure and content inside Tevello</li>
             <li>Largest migration: 67 courses, 1,445 videos, 1.12 TB</li>
           </ul>
-          <div class="tools-row"><span>Tevello</span><span>Shopify</span></div>
+          <p class="clabel stack">Tools</p>
+          <ul class="chips"><li>Tevello</li><li>Shopify</li></ul>
+          <p class="srcnote">I export course content out of ThriveCart, Kajabi, Teachable and Podia, working in their course sections rather than the full products.</p>
         </div>
 
-        <div class="skill-card">
+        <div class="card">
           <h3>Onboarding and documentation</h3>
+          <p class="clabel">What I do</p>
           <ul class="does">
             <li>Member onboarding and upgrades, working checklists from 6 templates</li>
             <li>Verifying each member's data is correct and complete before handoff</li>
             <li>Writing help center articles, internal SOPs and setup guides</li>
             <li>Testing onboarding automations and logging the bugs I find</li>
           </ul>
-          <div class="tools-row"><span>ClickUp</span><span>Google Sheets</span><span>GoHighLevel</span></div>
+          <p class="clabel stack">Tools</p>
+          <ul class="chips"><li>ClickUp</li><li>Google Sheets</li><li>GoHighLevel</li></ul>
         </div>
 
-        <div class="skill-card">
+        <div class="card">
           <h3>Content and email</h3>
+          <p class="clabel">What I do</p>
           <ul class="does">
             <li>Writing and publishing the monthly customer newsletter</li>
             <li>Interviewing customers and writing success stories</li>
             <li>Copywriting and campaign creative</li>
             <li>Cold outreach and affiliate partner recruitment</li>
           </ul>
-          <div class="tools-row"><span>Canva</span><span>Metricool</span><span>LinkedIn</span></div>
+          <p class="clabel stack">Tools</p>
+          <ul class="chips"><li>Canva</li><li>Metricool</li><li>LinkedIn</li></ul>
         </div>
 
-        <div class="skill-card">
+        <div class="card">
           <h3>AI in daily work</h3>
+          <p class="clabel">What I do</p>
           <ul class="does">
             <li>Drafting and editing content</li>
             <li>Integration testing</li>
             <li>Pulling and shaping data for reports</li>
           </ul>
-          <div class="tools-row"><span>Claude</span><span>ChatGPT</span><span>MCP connectors</span></div>
+          <p class="clabel stack">Tools</p>
+          <ul class="chips"><li>Claude</li><li>ChatGPT</li><li>MCP connectors</li></ul>
         </div>
 
-        <div class="skill-card">
+        <div class="card">
           <h3>Operations and reporting</h3>
+          <p class="clabel">What I do</p>
           <ul class="does">
             <li>Weekly SaaS metrics and funnel report, built from Mantle and Sheets data</li>
             <li>Flagging what changed, like the churn issue that led to a feature recommendation</li>
             <li>Coordinating marketing and operations directly with the founder</li>
           </ul>
-          <div class="tools-row"><span>Mantle</span><span>Google Sheets</span><span>ClickUp</span><span>Basecamp</span></div>
+          <p class="clabel stack">Tools</p>
+          <ul class="chips"><li>Mantle</li><li>Google Sheets</li><li>ClickUp</li><li>Basecamp</li></ul>
         </div>
-      </div>
 
-      <div class="prior-tools">
-        <p>Used earlier in my career (2021–2024) for media buying, funnels, automations and landing page tests. I haven't worked in them day to day since:</p>
+      </div>
+      <div class="prior">
+        <p>Used earlier in my career (2021-2024) for media buying, funnels, automations and landing page tests. I haven't worked in them day to day since, and these platforms have moved on since:</p>
         <ul>
           <li>Meta Ads Manager</li><li>Google Ads</li><li>YouTube Ads</li><li>TikTok Ads</li><li>Zapier</li><li>ActiveCampaign</li><li>Swipe Pages</li><li>Unbounce</li><li>ClickFunnels</li><li>A/B split testing</li><li>Hotjar</li><li>Mouseflow</li><li>Discord</li><li>ChatDaddy</li>
         </ul>
@@ -783,16 +675,28 @@
     </div>
   </section>
 
-  <!-- ════ CONTACT ════ -->
+  <section id="services">
+    <div class="wrap">
+      <h2>How I can help</h2>
+      <p class="lead">Hands-on marketing operations for founder-led SaaS, online course, coaching and membership businesses. Remote, from the Philippines, working directly with founders and small teams.</p>
+      <div class="services">
+        <div class="card"><h3>Operations management and SaaS reporting</h3><p>Weekly KPI, funnel and SaaS metrics reports that show founders what changed and what needs attention.</p></div>
+        <div class="card"><h3>CRM management and data cleanup</h3><p>GoHighLevel audits: merging duplicates, standardizing tags and fields, segmenting members and reconciling records against your sheets.</p></div>
+        <div class="card"><h3>Course migration and customer onboarding</h3><p>Moving courses and members onto Shopify from Kajabi, Teachable, Podia and other platforms, then onboarding them.</p></div>
+        <div class="card"><h3>Help center, SOPs and technical writing</h3><p>Customer-facing help articles, tutorial videos and internal SOPs your team can follow.</p></div>
+        <div class="card"><h3>Email marketing and customer stories</h3><p>Newsletters, customer success stories and social copy built from real customer results.</p></div>
+        <div class="card"><h3>Funnels and landing pages</h3><p>Lead generation funnels and landing pages in GoHighLevel.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section id="contact">
     <div class="wrap">
-      <div class="contact-box">
-        <div>
-          <h2>Let's work together</h2>
-          <p>I'm open to remote marketing operations roles. Email me, or view my resume for the full details.</p>
-        </div>
-        <div class="btns">
-          <a class="btn white" href="mailto:kamilleaerron88@gmail.com">kamilleaerron88@gmail.com</a>
+      <div class="contact">
+        <h2>Let's work together</h2>
+        <p>I'm open to remote marketing operations roles. Email me, or view my resume for the full details.</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn primary" href="mailto:kamilleaerron88@gmail.com">kamilleaerron88@gmail.com</a>
           <a class="btn ghost" href="resume.html">View resume</a>
         </div>
       </div>
@@ -805,13 +709,14 @@
   <div class="wrap">© 2026 Kamille Aerron De Guzman · Nueva Ecija, Philippines</div>
 </footer>
 
+<div class="fx-progress" aria-hidden="true"></div>
 <script>
 (function () {
   var root = document.documentElement;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Scroll reveal
-  var targets = document.querySelectorAll("section:not(.hero) h2, .lead, .contact-box, .case, .case-gallery");
+  var targets = document.querySelectorAll("section:not(.hero) h2, .lead, .job, .subhead, figure, .card, .tools, .prior, .contact");
   if ("IntersectionObserver" in window && !reduce) {
     root.classList.add("fx");
     targets.forEach(function (el) { el.classList.add("reveal"); });
@@ -819,16 +724,44 @@
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
       });
-    }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
+    }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
     targets.forEach(function (el) { io.observe(el); });
+    // Failsafe: never leave the page invisible if the observer does not fire
     setTimeout(function () {
       targets.forEach(function (el) { el.classList.add("in"); });
-    }, 2000);
+    }, 1600);
   }
 
-  // Header shadow on scroll
+  // Count-up numbers in the stat boxes (final text is unchanged)
+  var nums = document.querySelectorAll(".stat b");
+  function countUp(el) {
+    var raw = el.textContent.trim();
+    var end = parseInt(raw, 10);
+    var suffix = raw.replace(/[0-9]/g, "");
+    if (isNaN(end)) return;
+    var start = null;
+    function step(t) {
+      if (!start) start = t;
+      var p = Math.min((t - start) / 1400, 1);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suffix;
+      if (p < 1) requestAnimationFrame(step); else el.textContent = raw;
+    }
+    requestAnimationFrame(step);
+  }
+  var stats = document.querySelector(".stats");
+  if (stats && "IntersectionObserver" in window && !reduce) {
+    var sio = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { nums.forEach(countUp); sio.disconnect(); }
+    }, { threshold: 0.4 });
+    sio.observe(stats);
+  }
+
+  // Progress bar and header shadow
+  var bar = document.querySelector(".fx-progress");
   var header = document.querySelector("header.nav");
   function onScroll() {
+    var max = root.scrollHeight - root.clientHeight;
+    bar.style.width = (max > 0 ? (root.scrollTop / max) * 100 : 0) + "%";
     if (header) header.classList.toggle("scrolled", root.scrollTop > 10);
   }
   window.addEventListener("scroll", onScroll, { passive: true });
