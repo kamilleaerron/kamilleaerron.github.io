@@ -96,10 +96,13 @@
   .stat b { display: block; font-family: "Fraunces", Georgia, serif; font-size: 30px; color: var(--accent); line-height: 1.1; }
   .stat span { font-size: 14px; color: var(--muted); }
 
-  .timeline { display: grid; gap: 18px; }
-  .job { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
+  .timeline { position: relative; padding-left: 36px; }
+  .timeline::before { content: ""; position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px; background: var(--coral); opacity: .35; }
+  .job { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; margin-bottom: 18px; }
+  .job:last-child { margin-bottom: 0; }
+  .job::before { content: ""; position: absolute; left: -31px; top: 28px; width: 12px; height: 12px; border-radius: 50%; background: var(--coral); border: 3px solid var(--bg); box-shadow: 0 0 0 2px var(--coral); z-index: 1; }
   .job .meta { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-  .job .when { color: var(--muted); font-size: 15px; }
+  .job .when { color: var(--coral); font-size: 15px; font-weight: 600; }
   .job .org { color: var(--muted); margin: 0 0 10px; font-size: 15px; }
   .job ul { margin: 0; padding-left: 20px; }
   .job li { margin: 4px 0; }
@@ -264,11 +267,10 @@
     background: var(--accent);
   }
 
-  /* Experience cards */
-  .job { position: relative; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease; }
-  .job::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--accent); transform: scaleY(0); transform-origin: top; transition: transform .4s ease; }
+  /* Experience timeline */
+  .job { transition: transform .3s ease, box-shadow .3s ease; }
   .job:hover { transform: translateX(4px); box-shadow: 0 12px 30px rgba(28,31,36,.08); }
-  .job:hover::before { transform: scaleY(1); }
+  .job:hover::before { background: var(--coral-hover); box-shadow: 0 0 0 2px var(--coral-hover); }
 
   /* Work section: tinted band with a wave edge */
   #work { position: relative; background: #ebeef2; }
